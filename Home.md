@@ -14,3 +14,8 @@
 ## Основные задачи проекта:
 
 ## Архитектура проекта:
+
+Ссылки на примеры
+https://github.com/moevm/gui-1h2018-06/wiki
+https://github.com/moevm/gui-1h2018-11/wiki
+ 
