@@ -12,12 +12,15 @@
 
 ## Сценарии использования:
 
-[Главная](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
+[Главная страница](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
+
+[Страница с не сделанными заданиями](https://drive.google.com/file/d/1wlqUuDrNQLzaO-HfMtido3PbjgDbCR_t/view?usp=sharing)
 
 ## Анализ предметной области:
 ### Тезаурус предметной области:
 
 ## Основные задачи проекта:
+Получить практические навыки в разработке на фреймворке flutter и разворачивание приложения c помощью docker.
 
 ## Архитектура проекта:
 
