@@ -12,7 +12,7 @@
 
 ## Сценарии использования:
 
-![Главная](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
+[Главная](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
 
 ## Анализ предметной области:
 ### Тезаурус предметной области:
