@@ -17,9 +17,9 @@
 
 Начальный макет приложения:
 
-[Главная страница](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
+- [Главная страница](https://drive.google.com/file/d/1kDZXPvEDJu33pHhY4eVIFC9S_OMiIwTJ/view?usp=sharing)
 
-[Страница с не сделанными заданиями](https://drive.google.com/file/d/1wlqUuDrNQLzaO-HfMtido3PbjgDbCR_t/view?usp=sharing)
+- [Страница с не сделанными заданиями](https://drive.google.com/file/d/1wlqUuDrNQLzaO-HfMtido3PbjgDbCR_t/view?usp=sharing)
 
 Макет представлен для мобильного приложения, но так как фреймворк flutter недавно получил стабильные версии под web и пк, то на это обращать внимания не стоит.
 
