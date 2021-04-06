@@ -33,5 +33,6 @@
 ![pic1](https://sun9-48.userapi.com/impf/bmVl9-b8vydTxPIRjNXv38Yg_P6KEpCGgxtTXg/rXS9bw3qeRs.jpg?size=263x313&quality=96&sign=9a6b7cb217c330ceaed350f9cc26df50&type=album)
 
 UML-диаграмма:
+
 ![pic2](https://sun9-21.userapi.com/impf/k644qtxdxnN1dqQ4hGgDJgfofy_JvzaNABUfxw/Lq5aHxiw274.jpg?size=611x468&quality=96&sign=8914a1d8a9fa1e0dd0db996341794344&type=album)
  
