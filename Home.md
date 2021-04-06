@@ -30,8 +30,8 @@
 
 ## Архитектура проекта:
 Планируется реализация клиент-серверной архитектуры с использованием паттерна MVP
-![pic2](https://sun9-48.userapi.com/impf/bmVl9-b8vydTxPIRjNXv38Yg_P6KEpCGgxtTXg/rXS9bw3qeRs.jpg?size=263x313&quality=96&sign=9a6b7cb217c330ceaed350f9cc26df50&type=album)
+![pic1](https://sun9-48.userapi.com/impf/bmVl9-b8vydTxPIRjNXv38Yg_P6KEpCGgxtTXg/rXS9bw3qeRs.jpg?size=263x313&quality=96&sign=9a6b7cb217c330ceaed350f9cc26df50&type=album)
 
 UML-диаграмма:
-![pic3](https://c.radikal.ru/c38/2104/4d/f567d8e78d8c.png)
+![pic2](https://c.radikal.ru/c27/2104/5a/d7b84aa3fe7c.jpg)
  
